@@ -1,0 +1,149 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+}
+
+.container {
+    background: linear-gradient(160deg, #8e44ad, #3498db);
+    min-height: 100vh;
+    padding: 0 60px;
+    box-sizing: border-box;
+    position: relative;
+    overflow: hidden;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0;
+}
+
+.logo {
+    font-family: 'Pacifico', cursive;
+    font-size: 38px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin: 0 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 300;
+}
+
+.buttons button {
+    border: none;
+    padding: 12px 28px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 17px;
+    font-weight: 400;
+    margin-left: 15px;
+}
+
+.signup {
+    background-color: #a063d3;
+    color: white;
+}
+
+.login {
+    background-color: white;
+    color: black;
+}
+
+main {
+    text-align: center;
+}
+
+.hero-text {
+    margin-top: 80px;
+}
+
+.hero-text h1 {
+    font-size: 110px;
+    margin: 0;
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: 1px;
+}
+
+.hero-text p {
+    font-size: 22px;
+    margin: 30px 0;
+    font-weight: 300;
+    line-height: 1.5;
+}
+
+.hero-buttons {
+    margin-top: 40px;
+}
+
+.hero-buttons button {
+    border: none;
+    padding: 18px 35px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    margin: 0 12px;
+    font-weight: 400;
+}
+
+.start-designing {
+    background-color: white;
+    color: black;
+}
+
+.explore-launches {
+    background-color: rgba(0, 0, 0, 0.2);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.hero-images {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 150px;
+}
+
+.hero-images svg {
+    position: absolute;
+    filter: drop-shadow(8px 8px 10px rgba(0, 0, 0, 0.3));
+}
+
+.shape-a {
+    width: 90px;
+    height: 90px;
+    left: 22%;
+    bottom: 10px;
+    transform: rotate(-20deg);
+}
+
+.shape-t {
+    width: 90px;
+    height: 90px;
+    left: 48%;
+    bottom: -20px;
+    transform: rotate(10deg);
+}
+
+.shape-cap {
+    width: 130px;
+    height: 130px;
+    right: 18%;
+    bottom: 0;
+    transform: rotate(15deg);
+}
